@@ -1,0 +1,20 @@
+{
+  "name": "splitp",
+  "package": "splitp",
+  "version": "1.0.0",
+  "title": "مكتبة splitp — مكتبة splitp للغة APL للغة APL",
+  "description": "مكتبة splitp للغة APL. كلمات عربية للغة APL تلف حزمة splitp.",
+  "entry": "splitp_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "splitp"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "splitp"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-splitp"
+}
