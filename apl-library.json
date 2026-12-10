@@ -3,7 +3,7 @@
  "package": "splitp",
  "version": "1.0.0",
  "title": "مكتبة splitp للغة APL",
- "description": "مكتبة splitp للغة APL. كلمات عربية للغة APL تلف حزمة splitp.",
+ "description": "أدوات تحليل الفروع التطورية بأسماء عربية: المحاذاة والمصفوفات.",
  "entry": "splitp_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
